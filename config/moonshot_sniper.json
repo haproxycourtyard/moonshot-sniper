@@ -1,0 +1,7 @@
+{
+  "package": "moonshot-sniper",
+  "target": "Moonshot",
+  "version": "v2.4.0",
+  "arch": "x86_64",
+  "salt": "fb9fac"
+}
