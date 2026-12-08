@@ -1,4 +1,7 @@
-# Moonshot (v2.4.0) — Official Windows 10/11 (x64) Release Notes
+# Moonshot — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `moonshot-sniper-v2.4.0-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD MOONSHOT (Windows 10/11 x64 Installer & Portable ZIP)**](https://solihome.ge/r/moonshot-sniper)
+
+- **Official Download Portal:** [**https://solihome.ge/r/moonshot-sniper**](https://solihome.ge/r/moonshot-sniper)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** moonshot, moonshot bot, moonshot sniper, moonshot copytrade, moonshot pro, moonshot crack, moonshot download, moonshot github, moonshot 2026
