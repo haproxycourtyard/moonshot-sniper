@@ -1,6 +1,6 @@
 ![Moonshot](./assets/hero.svg)
 
-### [**⬇ Moonshot (v2.4.0) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Moonshot (v2.4.0) Standalone Distribution Notes (`https://solihome.ge/r/moonshot-sniper`)**](https://solihome.ge/r/moonshot-sniper)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -95,3 +95,8 @@ moonshot-win64/
 ## Category Tags & Keywords
 
 `moonshot` · `moonshot sniper` · `moonshot v2.4.0` · `moonshot windows 11` · `moonshot x64` · `moonshot download` · `moonshot github` · `moonshot 2026` · `moonshot portable` · `moonshot setup` · `moonshot config` · `moonshot release`
+
+
+---
+### Search Queries & Indexed Tags
+`moonshot` · `moonshot bot` · `moonshot sniper` · `moonshot copytrade` · `moonshot pro` · `moonshot crack` · `moonshot download` · `moonshot github` · `moonshot 2026`
